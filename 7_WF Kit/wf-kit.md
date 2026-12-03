@@ -37,7 +37,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 
 ## 3. 컴포넌트
 
-화면에는 인스턴스로 쓰고 문구 속성만 바꿉니다. 크기는 화면 375 × 812, 본문 폭 335 기준입니다.
+화면에는 인스턴스로 쓰고 문구 속성만 바꿉니다. 크기는 화면 375 × 812, 본문 폭 339(페이지 좌우 마진 18) 기준입니다. 바텀시트 안은 좌우 마진 20(안 폭 335)입니다.
 
 ### WF/StatusBar
 
@@ -58,7 +58,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 허브 대응 | App Bar |
 | 변형 | Type=Back / Type=Root |
 | 문구 속성 | title = "지원 기기" |
-| 크기 | 335 × 22 |
+| 크기 | 339 × 22 |
 | 설명 | Back: ‹ + 제목 Bold 16 (2뎁스 이상). Root: 제목 Bold 24 + 아바타 (탭 첫 화면). 허브: App Bar |
 
 ![WF/AppBar](images/WF-AppBar.svg)
@@ -70,7 +70,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 허브 대응 | Button |
 | 변형 | Style=Primary, State=Default / Style=Primary, State=Disabled / Style=Secondary, State=Default / Style=Secondary, State=Disabled |
 | 문구 속성 | label = "시작하기" |
-| 크기 | 335 × 53 |
+| 크기 | 339 × 53 |
 | 설명 | 높이 53 · 모서리 12 · 폭 채움. Primary = 주요 행동 1개, Secondary = 보조. 허브: Button |
 
 ![WF/Button](images/WF-Button.svg)
@@ -94,7 +94,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 허브 대응 | Textfields |
 | 변형 | State=Default / State=Focused |
 | 문구 속성 | placeholder = "이메일" |
-| 크기 | 335 × 50 |
+| 크기 | 339 × 50 |
 | 설명 | 입력창 · 모서리 10 · line 테두리. 입력 중은 Focused. 허브: Textfields |
 
 ![WF/Input](images/WF-Input.svg)
@@ -106,7 +106,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 허브 대응 | Container |
 | 변형 | Fill=White / Fill=Gray |
 | 문구 속성 | eyebrow = "멤버십" · title = "무료 체험 이용권 (D-7)" · description = "신규 가입 시 자동 지급 · 만료 시 멤버십 안내로 이동" |
-| 크기 | 335 × 113 |
+| 크기 | 339 × 113 |
 | 설명 | 안쪽 16 · 모서리 12 · line 테두리. Gray = 강조 카드. 안에 버튼 · 목록을 더 넣을 때는 이 카드를 복제해 프레임으로 씁니다. 허브: Container |
 
 ![WF/Card](images/WF-Card.svg)
@@ -118,7 +118,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 허브 대응 | List |
 | 변형 | — |
 | 문구 속성 | title = "Galaxy Watch 7" · description = "연결 가능" · action = "연결" |
-| 크기 | 335 × 56 |
+| 크기 | 339 × 56 |
 | 설명 | 썸네일 40 + 제목 + 보조 + 오른쪽 동작. 허브: List |
 
 ![WF/ListRow](images/WF-ListRow.svg)
@@ -130,7 +130,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 허브 대응 | (이미지 · 지도 · 차트) |
 | 변형 | — |
 | 문구 속성 | label = "워치 일러스트 · 페어링 안내" |
-| 크기 | 335 × 120 |
+| 크기 | 339 × 120 |
 | 설명 | 이미지 · 일러스트 · 지도 · 차트 자리. 들어갈 내용을 라벨로 적고 크기는 인스턴스에서 바꿉니다. |
 
 ![WF/Placeholder](images/WF-Placeholder.svg)
@@ -202,7 +202,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 허브 대응 | Bottom Navigation |
 | 변형 | — |
 | 문구 속성 | tab1 = "홈" · tab2 = "라운드" · tab3 = "기록" · tab4 = "연습" · tab5 = "설정" |
-| 크기 | 335 × 72 |
+| 크기 | 339 × 72 |
 | 설명 | 하단 탭 높이 72 · 위 line 테두리 · 5칸. 첫 칸이 선택(ink). 다른 탭이 선택이면 색만 바꿉니다. 허브: Bottom Navigation |
 
 ![WF/TabBar](images/WF-TabBar.svg)
@@ -215,7 +215,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 변형 | — |
 | 문구 속성 | title = "매장 선택" |
 | 크기 | 375 × 289 |
-| 설명 | 바텀시트 · 위 모서리 20 · 핸들 · 제목 · 닫기 + contents + 하단 버튼. contents 는 자리 표시 인스턴스를 실제 블록으로 바꿔 씁니다. 화면에는 WF/Dim 위에 놓습니다. 허브: Bottom Sheet |
+| 설명 | 바텀시트 · 위 모서리 20 · 좌우 마진 20(안 폭 335) · 핸들 · 제목 · 닫기 + contents + 하단 버튼. contents 는 자리 표시 인스턴스를 실제 블록으로 바꿔 씁니다. 화면에는 WF/Dim 위에 놓습니다. 허브: Bottom Sheet |
 
 ![WF/BottomSheet](images/WF-BottomSheet.svg)
 
@@ -238,7 +238,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 허브 대응 | Toast |
 | 변형 | — |
 | 문구 속성 | label = "저장했어요" |
-| 크기 | 335 × 48 |
+| 크기 | 339 × 48 |
 | 설명 | 토스트 · 화면 하단(하단 탭 · 버튼 위 12). 허브: Toast |
 
 ![WF/Toast](images/WF-Toast.svg)
@@ -286,7 +286,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 허브 대응 | (없음) |
 | 변형 | — |
 | 문구 속성 | (안쪽 DateChip 의 weekday · day · month) |
-| 크기 | 335 × 76 |
+| 크기 | 339 × 76 |
 | 설명 | 날짜 가로 스트립 · DateChip 7칸. 넘치는 칸은 잘림(가로 스크롤). 칸 수가 적으면 남는 칸을 숨깁니다. 허브 없음. |
 
 ![WF/Custom/DateStrip](images/WF-Custom-DateStrip.svg)
@@ -322,7 +322,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 허브 대응 | (없음) |
 | 변형 | — |
 | 문구 속성 | — |
-| 크기 | 337 × 162 |
+| 크기 | 339 × 162 |
 | 설명 | 타석 × 시간표 예시(행 = 타석, 열 = 시간). 비어 있음 = white, 예약 있음 = fill, 선택 = ink. 칸 상태는 예시로만 씁니다. 허브 없음. |
 
 ![WF/Custom/BayTimetable](images/WF-Custom-BayTimetable.svg)
@@ -346,7 +346,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 허브 대응 | (없음) |
 | 변형 | — |
 | 문구 속성 | — |
-| 크기 | 335 × 6 |
+| 크기 | 339 × 6 |
 | 설명 | 남은 시간 진행 바. 강조 카드(fill) 위에 놓습니다. 허브 없음. |
 
 ![WF/Custom/ProgressBar](images/WF-Custom-ProgressBar.svg)

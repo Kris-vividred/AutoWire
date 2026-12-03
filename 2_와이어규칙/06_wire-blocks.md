@@ -25,7 +25,7 @@ description: WF Kit 블록 목록과 허브 App 컴포넌트 대응
 | WF/Chip | Chips | 모서리 999 · line 테두리 · 선택 ink 채움 |
 | WF/Tab | Tab | 선택 ink 글자 + 밑줄 2, 미선택 sub 글자 |
 | WF/TabBar | Bottom Navigation | 높이 72 · 위 line 테두리 · 5칸 · 선택 ink 원 / 나머지 shape 원 + 라벨 10 |
-| WF/BottomSheet | Bottom Sheet | 위 모서리 20 · 핸들 · 제목 · 닫기 + 내용 + 하단 버튼 |
+| WF/BottomSheet | Bottom Sheet | 위 모서리 20 · 좌우 마진 20 · 핸들 · 제목 · 닫기 + 내용 + 하단 버튼 |
 | WF/Popup | Popup | 모서리 16 · 제목 · 본문 · 버튼 1~2개 · 뒤 딤 #000 40% |
 | WF/Toast | Toast | ink 채움 · white 글자 · 모서리 12 · 하단 |
 
