@@ -42,6 +42,6 @@ description: WF Kit 블록 목록과 허브 App 컴포넌트 대응
 
 ## 4. 키트 위치
 
-- WF Kit 은 7_WF Kit/wf-kit.md 카드에 있습니다. 컴포넌트 19개(위 표 17종 + WF/Dim · WF/Marker)가 카드 안 미리보기에 원본으로 들어 있습니다.
+- WF Kit 은 7_WF Kit/wf-kit.md 카드에 있습니다. 컴포넌트 26개(위 표 17종 + WF/Dim · WF/Marker + WF/Custom 7개)가 카드 안 미리보기에 원본으로 들어 있습니다.
 - 색은 변수 컬렉션 FS_Wireframe 의 wf/ink · sub · line · shape · fill · white · dim 7개에, 글자는 텍스트 스타일 wf/heading-28 ~ wf/tab-10 11개에 연결되어 있습니다.
 - wf-kit.md 맨 아래 Phone template(A5 홈 예시)을 복제해서 새 화면을 시작합니다. Status bar → Body → Tab bar 구조가 들어 있습니다.

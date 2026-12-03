@@ -1,6 +1,6 @@
 ---
 name: wf-kit
-description: 와이어에 쓰는 WF Kit 컴포넌트 19개 · 색 변수 7개 · 텍스트 스타일 11개 목록
+description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 · 텍스트 스타일 11개 목록
 ---
 
 # WF Kit
@@ -266,6 +266,90 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 19개 · 색 변수 7개 ·
 | 설명 | 주석 번호 마커 20 (11_annotation). 폰 프레임 밖 설명 패널 번호와 맞춥니다. |
 
 ![WF/Marker](images/WF-Marker.svg)
+
+### WF/Custom/DateChip
+
+| 항목 | 값 |
+|---|---|
+| 허브 대응 | (없음) |
+| 변형 | Selected=On / Selected=Off |
+| 문구 속성 | weekday = "목" · day = "3" · month = "12월" (On만) |
+| 크기 | 60 × 76 |
+| 설명 | 날짜 한 칸(요일 · 일). 선택 = ink 채움, 선택 칸에만 월 표시. 허브 없음 — 시안 때 컴포넌트 필요. |
+
+![WF/Custom/DateChip](images/WF-Custom-DateChip.svg)
+
+### WF/Custom/DateStrip
+
+| 항목 | 값 |
+|---|---|
+| 허브 대응 | (없음) |
+| 변형 | — |
+| 문구 속성 | (안쪽 DateChip 의 weekday · day · month) |
+| 크기 | 335 × 76 |
+| 설명 | 날짜 가로 스트립 · DateChip 7칸. 넘치는 칸은 잘림(가로 스크롤). 칸 수가 적으면 남는 칸을 숨깁니다. 허브 없음. |
+
+![WF/Custom/DateStrip](images/WF-Custom-DateStrip.svg)
+
+### WF/Custom/TimeChip
+
+| 항목 | 값 |
+|---|---|
+| 허브 대응 | (없음) |
+| 변형 | State=Available / State=Disabled |
+| 문구 속성 | time = "12:30" · status = "가능" |
+| 크기 | 77 × 57 |
+| 설명 | 시간 칩(시각 + 상태). 마감 · 휴무는 Disabled(fill 채움 + sub 글자). 4칸 줄바꿈 기준 폭 77. 허브 없음. |
+
+![WF/Custom/TimeChip](images/WF-Custom-TimeChip.svg)
+
+### WF/Custom/ViewToggle
+
+| 항목 | 값 |
+|---|---|
+| 허브 대응 | (없음) |
+| 변형 | View=List / View=Map |
+| 문구 속성 | — |
+| 크기 | 92 × 35 |
+| 설명 | 목록 / 지도 보기 전환 토글. 선택 쪽이 ink 채움. 허브 없음. |
+
+![WF/Custom/ViewToggle](images/WF-Custom-ViewToggle.svg)
+
+### WF/Custom/BayTimetable
+
+| 항목 | 값 |
+|---|---|
+| 허브 대응 | (없음) |
+| 변형 | — |
+| 문구 속성 | — |
+| 크기 | 337 × 162 |
+| 설명 | 타석 × 시간표 예시(행 = 타석, 열 = 시간). 비어 있음 = white, 예약 있음 = fill, 선택 = ink. 칸 상태는 예시로만 씁니다. 허브 없음. |
+
+![WF/Custom/BayTimetable](images/WF-Custom-BayTimetable.svg)
+
+### WF/Custom/Stepper
+
+| 항목 | 값 |
+|---|---|
+| 허브 대응 | (없음) |
+| 변형 | — |
+| 문구 속성 | value = "2명" |
+| 크기 | 121 × 32 |
+| 설명 | 수량 스테퍼(− 값 +). 허브 없음. |
+
+![WF/Custom/Stepper](images/WF-Custom-Stepper.svg)
+
+### WF/Custom/ProgressBar
+
+| 항목 | 값 |
+|---|---|
+| 허브 대응 | (없음) |
+| 변형 | — |
+| 문구 속성 | — |
+| 크기 | 335 × 6 |
+| 설명 | 남은 시간 진행 바. 강조 카드(fill) 위에 놓습니다. 허브 없음. |
+
+![WF/Custom/ProgressBar](images/WF-Custom-ProgressBar.svg)
 
 ### Phone template
 
