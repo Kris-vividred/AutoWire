@@ -16,7 +16,7 @@ description: 기획서와 와이어를 담는 Figma 페이지 · 섹션 구성
 | IA · Flowchart | IA 트리 · 플로우차트 | /ia-flow |
 | Wireframe | WF Kit · 화면 목록 표 · 화면 와이어 | /screen-list · /wire-screen |
 | Review | 리뷰 노트 (MEETING NOTE 형식) | /wire-check |
-| .Change Log | 변경 이력 | — |
+| Change Log | 변경 이력 | — |
 
 ## 2. Wireframe 페이지 안
 
