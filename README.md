@@ -15,6 +15,8 @@ description: 기획서를 읽고 Figma 에 그레이스케일 와이어프레임
 2. 필수 4개(01 wireframe-rules · 04 grayscale · 05 frame-naming · 06 wire-blocks)를 읽습니다.
 3. /spec-import → /screen-list → /wire-screen 순서로 시작합니다.
 
+명령 순서 · 설치 · 예시는 USAGE.md (사용방법)에 있습니다.
+
 ## 폴더 구성
 
 | 폴더 | 내용 |
