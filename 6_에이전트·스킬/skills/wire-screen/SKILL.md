@@ -5,6 +5,8 @@ description: 화면 와이어 그리기 (wireframe-builder)
 
 # /wire-screen
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 화면 목록 표 한 행(기획서 장) 단위로 실행합니다.
 
 ## 실행

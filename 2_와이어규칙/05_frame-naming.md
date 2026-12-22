@@ -28,7 +28,7 @@ description: 화면 코드 · 라벨 · 폰 프레임 · 레이어 이름 규칙
 - 폰 프레임 안은 Status bar → Body → (Tab bar) 순서입니다.
 - 블록은 "블록 · 내용" 형식: Button · 시작하기, Card · 멤버십, Placeholder · 최근 라운드 요약.
 - 빈 간격용 Frame 은 Spacer 로 이름 붙입니다.
-- WF Kit 컴포넌트는 WF/이름 (기기별이면 WF/Watch/이름).
+- WF Kit 컴포넌트는 WF/이름 (기기별이면 WF/Watch/이름 — 워치 블록은 아직 키트에 없어 필요할 때 만듭니다).
 
 ## 4. 섹션 · 행
 

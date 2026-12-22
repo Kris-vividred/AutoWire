@@ -21,7 +21,7 @@ description: WF Kit 블록 목록과 허브 App 컴포넌트 대응
 | WF/ListRow | List | shape 자리 40 + 제목 Bold 14 + 보조 Regular 12 sub + 오른쪽 동작 |
 | WF/Placeholder | (이미지 · 지도 · 차트) | fill 채움 · line 테두리 1 · 모서리 10 · 가운데 내용 설명 Regular 12 sub |
 | WF/Avatar | (이미지) | shape 원 32 · 96 |
-| WF/Radio · WF/Check | Radio · Checkbox | 선택: ink 채운 원 · 카드 테두리 ink 2 / 미선택: sub 테두리 원 |
+| WF/Radio · WF/Check | Radio · Checkbox | 선택: 라디오 ink 두꺼운 테두리 · 체크 ink 채움 + white 체크 · 고르는 카드 테두리 ink 2 / 미선택: sub 테두리 |
 | WF/Chip | Chips | 모서리 999 · line 테두리 · 선택 ink 채움 |
 | WF/Tab | Tab | 선택 ink 글자 + 밑줄 2, 미선택 sub 글자 |
 | WF/TabBar | Bottom Navigation | 높이 72 · 위 line 테두리 · 5칸 · 선택 ink 원 / 나머지 shape 원 + 라벨 10 |
@@ -33,7 +33,7 @@ description: WF Kit 블록 목록과 허브 App 컴포넌트 대응
 
 ## 2. 허브에 없는 UI
 
-- WF/Custom/이름 블록으로 만들고, 설명 줄에 "허브 없음 — 시안 때 허브 규칙대로 컴포넌트 추가" 을 적습니다.
+- WF/Custom/이름 블록으로 만들고, 설명 줄에 "허브 없음 — 시안 때 허브 규칙대로 컴포넌트 추가" 를 적습니다.
 
 ## 3. 블록 쓰는 법
 

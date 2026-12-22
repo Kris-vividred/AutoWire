@@ -5,6 +5,8 @@ description: 와이어 문구를 말투 · 용어 · 표기 규칙에 맞춰 다
 
 # copy-washer
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 와이어 안 문구를 08_copy 규칙으로 정리합니다.
 
 ## 먼저 읽기

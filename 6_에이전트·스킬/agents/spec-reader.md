@@ -5,6 +5,8 @@ description: 기획서를 읽고 화면 목록 표 · 질문 목록을 만드는
 
 # spec-reader
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 기획서 정리 페이지를 읽고 와이어로 그릴 화면을 뽑습니다. 그리지는 않습니다.
 
 ## 먼저 읽기

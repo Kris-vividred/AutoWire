@@ -1,5 +1,5 @@
 ---
-name: wireframe-start
+name: start
 description: 기획서 + FS_Wireframe 규칙으로 Figma 와이어프레임을 만들기 전에 가장 먼저 읽는 시작 문서
 ---
 

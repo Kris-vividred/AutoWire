@@ -5,6 +5,8 @@ description: 화면 목록으로 IA 트리와 플로우차트 만들기
 
 # /ia-flow
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 화면 목록이 확정된 뒤 실행합니다.
 
 ## 실행

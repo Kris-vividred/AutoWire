@@ -5,6 +5,8 @@ description: 와이어를 규칙대로 점검하고 PASS / HOLD 를 내는 에�
 
 # wire-reviewer
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 완성된 행 · 섹션을 점검합니다. 고치지 않고 고칠 목록을 냅니다.
 
 ## 먼저 읽기

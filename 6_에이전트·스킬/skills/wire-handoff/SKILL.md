@@ -5,6 +5,8 @@ description: 시안 · 퍼블 단계로 넘길 전달물 묶기
 
 # /wire-handoff
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 /wire-check 가 PASS 인 뒤 실행합니다.
 
 ## 실행

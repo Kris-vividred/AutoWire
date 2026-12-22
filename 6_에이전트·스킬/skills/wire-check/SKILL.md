@@ -5,6 +5,8 @@ description: 와이어 점검과 PASS / HOLD (wire-reviewer)
 
 # /wire-check
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 리뷰 전 · 전달 전에 실행합니다.
 
 ## 실행

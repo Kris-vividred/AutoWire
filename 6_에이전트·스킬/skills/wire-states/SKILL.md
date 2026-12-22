@@ -5,6 +5,8 @@ description: 상태 · 권한 · 시트 · 팝업 와이어 그리기
 
 # /wire-states
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 기본 화면을 그린 뒤 실행합니다.
 
 ## 실행

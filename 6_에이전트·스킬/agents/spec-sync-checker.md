@@ -5,6 +5,8 @@ description: 기획서와 와이어가 서로 맞는지 확인하는 에이전�
 
 # spec-sync-checker
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 기획서가 바뀌거나 와이어를 고친 뒤 양쪽 차이를 찾습니다.
 
 ## 먼저 읽기

@@ -5,6 +5,8 @@ description: 기획서에서 화면 목록 표와 질문 목록 만들기 (spec-
 
 # /screen-list
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 기획서 정리가 끝난 뒤, 그리기 전에 실행합니다.
 
 ## 실행

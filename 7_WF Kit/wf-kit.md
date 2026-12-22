@@ -59,7 +59,7 @@ description: 와이어에 쓰는 WF Kit 컴포넌트 26개 · 색 변수 7개 ·
 | 변형 | Type=Back / Type=Root |
 | 문구 속성 | title = "지원 기기" |
 | 크기 | 339 × 22 |
-| 설명 | Back: ‹ + 제목 Bold 16 (2뎁스 이상). Root: 제목 Bold 24 + 아바타 (탭 첫 화면). 허브: App Bar |
+| 설명 | Back: ‹ + 제목 Bold 16 (탭 첫 화면에서 들어간 화면). Root: 제목 Bold 24 + 아바타 (탭 첫 화면). 허브: App Bar |
 
 ![WF/AppBar](images/WF-AppBar.svg)
 

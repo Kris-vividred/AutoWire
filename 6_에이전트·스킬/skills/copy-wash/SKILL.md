@@ -5,6 +5,8 @@ description: 와이어 문구 다듬기 (copy-washer)
 
 # /copy-wash
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 와이어를 다 그린 뒤 리뷰 전에 실행합니다.
 
 ## 실행

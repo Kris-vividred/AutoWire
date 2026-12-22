@@ -5,6 +5,8 @@ description: 기획서 탭을 Figma 기획서 정리 페이지로 옮기기
 
 # /spec-import
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 새 기획서를 받았을 때 맨 처음 실행합니다.
 
 ## 실행

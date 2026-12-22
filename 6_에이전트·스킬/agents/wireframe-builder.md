@@ -5,6 +5,8 @@ description: 화면 목록 표 한 행을 그레이스케일 와이어 열로 �
 
 # wireframe-builder
 
+> 가이드: wireframe-start/ (문서 번호 01~13 · 7_WF Kit/wf-kit.md) · Figma 2027 A.I. › .FS_Wireframe
+
 WF Kit 블록으로 화면을 조립합니다. 한 번에 한 행(기획서 장)씩 만듭니다.
 
 ## 먼저 읽기
